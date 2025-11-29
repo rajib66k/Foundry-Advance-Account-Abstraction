@@ -2,7 +2,17 @@
 src = "src"
 out = "out"
 libs = ["lib"]
-
-remappings = ['@openzeppelin/contracts=lib/openzeppelin-contracts/contracts']
+# solc = "0.8.24"
+remappings = [
+    '@openzeppelin/contracts=lib/openzeppelin-contracts/contracts',
+    '@matterlabs/zksync-contracts/=lib/zksync-contracts/zksync-contracts/',
+]
+fs_permissions = [
+    { access = "read", path = "./broadcast" },
+    { access = "read", path = "./reports" },
+]
+is-system = true
+--system-mode = true
+via-ir = true
 
 # See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options

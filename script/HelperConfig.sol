@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-pragma solidity 0.8.29;
+pragma solidity 0.8.24;
 
 import {Script} from "forge-std/Script.sol";
 import {EntryPoint} from "lib/account-abstraction/contracts/core/EntryPoint.sol";
@@ -15,9 +15,9 @@ contract HelperConfig is Script {
     }
 
     uint256 constant ETH_MAINNET_CHAIN_ID = 1;
-    uint256 constant ETH_SEPOLIA_CHAIN_ID = 11155111;
+    uint256 constant ETH_SEPOLIA_CHAIN_ID = 11_155_111;
     uint256 constant ZKSYNC_SEPOLIA_CHAIN_ID = 300;
-    uint256 constant LOCAL_CHAIN_ID = 31337;
+    uint256 constant LOCAL_CHAIN_ID = 31_337;
     uint256 constant ARBITRUM_MAINNET_CHAIN_ID = 42_161;
     uint256 constant ZKSYNC_MAINNET_CHAIN_ID = 324;
 

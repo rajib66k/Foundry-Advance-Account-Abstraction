@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
-pragma solidity 0.8.29;
+pragma solidity 0.8.24;
 
-import {Test, console} from "forge-std/Test.sol";
+import {Test} from "forge-std/Test.sol";
 import {MinimalAccount} from "../../src/etherium/MinimalAccount.sol";
 import {DeployMinimal} from "../../script/DeployMinimal.sol";
 import {HelperConfig} from "../../script/HelperConfig.sol";

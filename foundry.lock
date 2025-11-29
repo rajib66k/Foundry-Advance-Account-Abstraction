@@ -1,8 +1,8 @@
 {
   "lib/account-abstraction": {
     "tag": {
-      "name": "v0.9.0",
-      "rev": "f54584edd4c627e084d04c315dcabda48a6b9ea9"
+      "name": "v0.7.0",
+      "rev": "7af70c8993a6f42973f520ae0752386a5032abe7"
     }
   },
   "lib/forge-std": {
@@ -13,14 +13,20 @@
   },
   "lib/foundry-devops": {
     "tag": {
-      "name": "0.4.0",
-      "rev": "efff097a87e70c3d15661c9f2a2daeae0b33d5d5"
+      "name": "0.2.2",
+      "rev": "df9f90b490423578142b5dd50752db9427efb2ac"
+    }
+  },
+  "lib/foundry-era-contracts": {
+    "tag": {
+      "name": "0.0.3",
+      "rev": "3f99de4a37b126c5cb0466067f37be0c932167b2"
     }
   },
   "lib/openzeppelin-contracts": {
     "tag": {
-      "name": "v5.5.0",
-      "rev": "fcbae5394ae8ad52d8e580a3477db99814b9d565"
+      "name": "v5.0.2",
+      "rev": "dbb6104ce834628e473d2173bbc9d47f81a9eec3"
     }
   }
 }

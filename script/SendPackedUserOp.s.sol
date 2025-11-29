@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-pragma solidity 0.8.29;
+pragma solidity 0.8.24;
 
 import {Script} from "forge-std/Script.sol";
 import {PackedUserOperation} from "lib/account-abstraction/contracts/interfaces/PackedUserOperation.sol";
@@ -46,12 +46,13 @@ contract SendPackedUserOp is Script {
         bytes32 userOpHash = IEntryPoint(config.entryPoint).getUserOpHash(userOp);
         bytes32 digest = userOpHash.toEthSignedMessageHash();
 
-        // config.account is not the account address from HelperConfig. it the private stored in local named account. foundry is smart enough to get it without exposing privet key.
+        // config.account is not the account address from HelperConfig. it the private stored in local named account.
+        // foundry is smart enough to get it without exposing privet key.
         uint8 v;
         bytes32 r;
         bytes32 s;
         uint256 ANVIL_DEFULT_KEY = 0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80;
-        if (block.chainid == 31337) {
+        if (block.chainid == 31_337) {
             (v, r, s) = vm.sign(ANVIL_DEFULT_KEY, digest);
         } else {
             (v, r, s) = vm.sign(config.account, digest);
@@ -65,7 +66,7 @@ contract SendPackedUserOp is Script {
         pure
         returns (PackedUserOperation memory)
     {
-        uint128 verificationGasLimit = 16777216;
+        uint128 verificationGasLimit = 16_777_216;
         uint128 callGasLimit = verificationGasLimit;
         uint128 maxPriorityFeePerGas = 256;
         uint128 maxFeePerGas = maxPriorityFeePerGas;
